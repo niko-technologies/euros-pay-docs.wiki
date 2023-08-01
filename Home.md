@@ -1,6 +1,6 @@
 # Payment Gateway
 
-[[https://github.com/niko-technologies/euros-pay-docs/blob/main/logo.png|Niko Technologies]]
+[[https://github.com/niko-technologies/euros-pay-docs/blob/main/logo2.png|Niko Technologies]]
 
 Niko Technologies payment gateway docs
 
