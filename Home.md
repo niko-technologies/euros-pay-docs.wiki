@@ -1,8 +1,8 @@
 # Payment Gateway
 
-[[https://github.com/niko-technologies/euros-pay-docs/blob/main/logo2.png|Niko Technologies]]
+[[https://github.com/niko-technologies/euros-pay-docs/blob/main/logo2.png|Eurospay]]
 
-Niko Technologies payment gateway docs
+Eurospay payment gateway docs
 
 Table of contents
 

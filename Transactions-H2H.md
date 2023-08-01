@@ -19,7 +19,7 @@ Content-type: application/json
 	"orderId":         "your-uniq-order-id",
 	"redirectUrl":     "https://wp.pl",
 	"customerIp":      "8.1.66.44",
-	"failRedirectUrl": "https://client-stage.niko.technology/transactions/status/failed",
+	"failRedirectUrl": "https://client.euros-pay.com/transactions/status/failed",
 	"confirmationUrl": "https://some-partner.euros-pay.com/confirm",
 	"browser":         {
 		"acceptHeader":   "*/*",
