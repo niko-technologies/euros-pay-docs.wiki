@@ -4,7 +4,7 @@
 
 | Param                   | Description                                                                                                                                           | Type   |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
-| id                      | Transaction id in SecurePayCard system                                                                                                                | string |
+| id                      | Transaction id in euros-pay system                                                                                                                | string |
 | orderId                 | Identifier in your system.                                                                                                                            | string |
 | amount                  | Transaction amount                                                                                                                                    | number |
 | currencyCode            | Transaction currency code.                                                                                                                            | string |

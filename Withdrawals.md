@@ -38,7 +38,7 @@ Response:
 
 | Param                 | Description                                                                 | Type          |
 | --------------------- | --------------------------------------------------------------------------- | ------------- |
-| id                    | id in securepaycard                                                         | string        |
+| id                    | id in euros-pay                                                         | string        |
 | amount                | amount in specified currency code                                           | number(float) |
 | currencyCode          | withdrawal currency `UAH`                                                   | string        |
 | fee                   | fee amount                                                                  | number(float) |
@@ -84,7 +84,7 @@ Response:
 
 | Param                 | Description                                                                 | Type          |
 | --------------------- | --------------------------------------------------------------------------- | ------------- |
-| id                    | id in securepaycard                                                         | string        |
+| id                    | id in euros-pay                                                         | string        |
 | amount                | amount in specified currency code                                           | number(float) |
 | currencyCode          | withdrawal currency `UAH`                                                   | string        |
 | fee                   | fee amount                                                                  | number(float) |
@@ -304,7 +304,7 @@ Response:
 ​
 | Param | Description | Type |
 | --------------------- | --------------------------------------------------------------------------- | ------------- |
-| id | id in securepaycard | string |
+| id | id in euros-pay | string |
 | amount | amount in specified currency code | number(float) |
 | currencyCode | withdrawal currency `UAH` | string |
 | fee | fee amount | number(float) |
@@ -356,7 +356,7 @@ Response:
 ​
 | Param | Description | Type |
 | --------------------- | --------------------------------------------------------------------------- | ------------- |
-| id | id in securepaycard | string |
+| id | id in euros-pay | string |
 | amount | amount in specified currency code | number(float) |
 | currencyCode | withdrawal currency `UAH` | string |
 | fee | fee amount | number(float) |

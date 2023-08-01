@@ -62,7 +62,7 @@ Define the status of merchant service webhook handling about transaction.
 | Status     | Description                               |
 | ---------- | ----------------------------------------- |
 | initial    | Initial status of withdrawal              |
-| rejected   | Withdrawal rejected by securepaycard      |
+| rejected   | Withdrawal rejected by euros-pay      |
 | processing | Withdrawal in process                     |
 | failed     | Withdrawal failed by third party provider |
 | success    | Withdrawal successful processed           |

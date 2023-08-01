@@ -36,7 +36,7 @@ Content-type: application/json
 {
   "client": {
     "phone": "+48500300200",
-    "email": "test@securepaycard.com"
+    "email": "test@euros-pay.com"
   },
   "payerData": {
     "addressLine1": "Jana Pawla 2 23/7",
@@ -49,8 +49,8 @@ Content-type: application/json
   "currencyCode": "EUR",
   "type": "auth",
   "orderId": "c757d923-5deb-4774-80fe-162a19293c2e",
-  "redirectUrl": "https://some-partner.securepaycard.com/redirect",
-  "confirmationUrl": "https://some-partner.securepaycard.com/confirm"
+  "redirectUrl": "https://some-partner.euros-pay.com/redirect",
+  "confirmationUrl": "https://some-partner.euros-pay.com/confirm"
 }
 ```
 

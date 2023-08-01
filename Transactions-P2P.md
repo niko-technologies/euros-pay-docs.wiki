@@ -22,7 +22,7 @@ Content-type: application/json
 	"redirectUrl":     "https://wp.pl",
 	"customerIp":      "8.1.66.44",
 	"failRedirectUrl": "https://client-stage.niko.technology/transactions/status/failed",
-	"confirmationUrl": "https://some-partner.securepaycard.com/confirm",
+	"confirmationUrl": "https://some-partner.euros-pay.com/confirm",
 	"browser":         {
 		"acceptHeader":   "*/*",
 		"userAgent":      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.0.0 Safari/537.36",

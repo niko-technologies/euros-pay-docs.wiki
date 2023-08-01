@@ -30,13 +30,13 @@ Content-type: application/json
 {
   "client": {
     "phone": "+380505555555",
-    "email": "test@securepaycard.com"
+    "email": "test@euros-pay.com"
   },
   "amount": 10,
   "currencyCode": "EUR",
   "orderId": "c757d923-5deb-4774-80fe-162a19293c2e",
-  "redirectUrl": "https://some-partner.securepaycard.com/redirect",
-  "confirmationUrl": "https://some-partner.securepaycard.com/confirm"
+  "redirectUrl": "https://some-partner.euros-pay.com/redirect",
+  "confirmationUrl": "https://some-partner.euros-pay.com/confirm"
 }
 ```
 
@@ -54,13 +54,13 @@ const secretKey = 'YOUR_SECRET_KEY';
 const data = {
   client: {
     phone: '+380505555555',
-    email: 'test@securepaycard.com'
+    email: 'test@euros-pay.com'
   },
   amount: 10,
   currencyCode: 'EUR',
   orderId: 'c757d923-5deb-4774-80fe-162a19293c2e',
-  redirectUrl: 'https://some-partner.securepaycard.com/redirect',
-  confirmationUrl: 'https://some-partner.securepaycard.com/confirm'
+  redirectUrl: 'https://some-partner.euros-pay.com/redirect',
+  confirmationUrl: 'https://some-partner.euros-pay.com/confirm'
 }
 
 const signature = createHmac('sha256', secretKey)
